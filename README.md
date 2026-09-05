@@ -20,7 +20,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Prerequisites:** Willingness to have fun and think outside the box!
 
-**Course Files:** Available at the [Session Files]() folder.
+**Course Files:** Available at the [Session Files](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files) folder.
 
 **Software:** Dassault Systèmes [SolidWorks](https://www.solidworks.com/). 
 
@@ -58,7 +58,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 1]() folder.
+**Session Slides and File Parts:** Available at the [Session 1](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%201) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -80,7 +80,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 2]() folder.
+**Session Slides and File Parts:** Available at the [Session 2](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%202) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -102,7 +102,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 3]() folder.
+**Session Slides and File Parts:** Available at the [Session 3](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%203) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -125,7 +125,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 4]() folder.
+**Session Slides and File Parts:** Available at the [Session 4](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%204) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -146,7 +146,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 5]() folder.
+**Session Slides and File Parts:** Available at the [Session 5](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%205) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -166,7 +166,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 6]() folder.
+**Session Slides and File Parts:** Available at the [Session 6](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%206) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -188,7 +188,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 7]() folder.
+**Session Slides and File Parts:** Available at the [Session 7](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%207) folder.
 
 ([ back to top ](#back_to_top))
 
@@ -209,7 +209,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * Asynchronous: To be posted.
 * In-person: To be posted.
 
-**Session Slides and File Parts:** Available at the [Session 8]() folder.
+**Session Slides and File Parts:** Available at the [Session 8](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%208) folder.
 
 ([ back to top ](#back_to_top))
 
