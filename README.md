@@ -14,7 +14,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Instructor:** [Andy Eskenazi](https://lae.mit.edu/team/andy-eskenazi/) (MIT LAE PhD Student).
 
-**Meeting Times:** Wednesdays 3:00pm - 5:00pm. There are 8 weekly sessions, starting on 06/03/26 until 07/29/26. The sessions will take place on 06/03, 06/10, 06/17, 06/24, 07/08, 07/15, 07/22, and 07/29.
+**Meeting Times:** Mondays (M), Wednesdays (W), and Fridays (F), 3:00pm - 5:00pm. There are 8 weekly sessions, starting on 01/11/27 until 01/29/27. The sessions will take place on M-01/11, W-01/13, F-01/15, W-01/20, F-01/22, M-01/25, W-01/27 and F-01/29. Monday, 01/18 is a public holiday, so there will be no class.
 
 **Meeting Room:** [GIS & Data Lab](https://libraries.mit.edu/data-services/gis-data-lab/), Rotch Library (7-238).
 
