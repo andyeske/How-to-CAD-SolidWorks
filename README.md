@@ -14,15 +14,15 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Instructor:** [Andy Eskenazi](https://lae.mit.edu/team/andy-eskenazi/) (MIT LAE PhD Student).
 
-**Meeting Times:** Mondays (M), Wednesdays (W), and Fridays (F), 3:00pm - 5:00pm. There are 8 weekly sessions, starting on 01/11/27 until 01/29/27. The sessions will take place on M-01/11, W-01/13, F-01/15, W-01/20, F-01/22, M-01/25, W-01/27 and F-01/29. Monday, 01/18 is a public holiday, so there will be no class.
+**Meeting Times:** Mondays (M), Wednesdays (W), and Fridays (F), 3:00pm - 5:00pm. There are 8 weekly sessions, starting on 01/11/27 until 01/29/27. The sessions will take place on 01/11 (M), 01/13 (W), 01/15 (F), 01/20 (W), 01/22 (F), 01/25 (M), 01/27 (W) and 01/29 (F). Monday, 01/18 is a public holiday, so there will be no class.
 
 **Meeting Room:** [GIS & Data Lab](https://libraries.mit.edu/data-services/gis-data-lab/), Rotch Library (7-238).
 
 **Prerequisites:** Willingness to have fun and think outside the box!
 
-**Course Files:** Available at the [Session Files](https://github.com/andyeske/How-to-CAD-Creo/tree/main/Session%20Files) folder.
+**Course Files:** Available at the [Session Files]() folder.
 
-**Software:** PTC [Creo](https://www.ptc.com/en/products/creo?srsltid=AfmBOorFntnXL2z5rurftNEtHkb521Ur-AzZG9FwD01NwXnTY-DyJq1N). Creo is available [free of charge](https://www.ptc.com/en/education/free-software/creo-university-download?srsltid=AfmBOorwFRXhauafTuncLYHinXys4wpGp0yumA77QUFV6RkrmAJQ3m_W) to students and educators online.
+**Software:** Dassault Systèmes [SolidWorks](https://www.solidworks.com/). 
 
 ## Schedule
 
