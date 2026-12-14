@@ -54,7 +54,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * A Nintendo [NES controller](https://media.gamestop.com/i/gamestop/10122900/Nintendo-Entertainment-System-NES-Controller).
 
 **Session Recordings:** 
-* Asynchronous: To be posted.
+* Asynchronous: https://youtu.be/m2a-rUpZld4.
 * In-person: To be posted.
 
 **Session Slides and File Parts:** Available at the [Session 1](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%201) folder.
