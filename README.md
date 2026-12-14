@@ -59,6 +59,18 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Session Slides and File Parts:** Available at the [Session 1](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%201) folder.
 
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%201/DynaTAC.png" width="500"> 
+
+**Figure:** _A DynaTAC model_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%201/NES%20Controller.png" width="500"> 
+
+**Figure:** _An NES Controller_.
+</p>
+
 ([ back to top ](#back_to_top))
 
 ---
