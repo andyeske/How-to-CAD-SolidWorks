@@ -62,7 +62,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 <p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%201/DynaTAC.png" width="500"> 
 
-**Figure:** _A DynaTAC model_.
+**Figure:** _A DynaTAC phone model_.
 </p>
 
 <p align="left">
