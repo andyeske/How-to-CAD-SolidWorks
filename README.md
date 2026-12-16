@@ -108,7 +108,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 <p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%202/Hawaiian%20Keychain.png" width="500"> 
 
-**Figure:** _BONUS (from demo): A Hawaiian Airlines tail keychain_.
+**Figure:** _BONUS: A Hawaiian Airlines tail keychain_.
 </p>
 
 ([ back to top ](#back_to_top))
