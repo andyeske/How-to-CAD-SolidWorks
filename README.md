@@ -88,7 +88,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * A [Pikachu coin](https://m.media-amazon.com/images/I/61CQvDWh9ZL.jpg).
 
 **Session Recordings:** 
-* Asynchronous: To be posted.
+* Asynchronous: https://youtu.be/loka9fFAQMc.
 * In-person: To be posted.
 
 **Session Slides and File Parts:** Available at the [Session 2](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%202) folder.
