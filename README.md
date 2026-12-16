@@ -93,6 +93,24 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Session Slides and File Parts:** Available at the [Session 2](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%202) folder.
 
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%202/Portuguese%20Tile.png" width="500"> 
+
+**Figure:** _A Portuguese tile_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%202/Pikachu%20Coin.png" width="500"> 
+
+**Figure:** _A Pikachu coin_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%202/Hawaiian%20Keychain.png" width="500"> 
+
+**Figure:** _BONUS (from demo): A Hawaiian Airlines tail keychain_.
+</p>
+
 ([ back to top ](#back_to_top))
 
 ---
