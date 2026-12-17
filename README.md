@@ -134,6 +134,18 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 **Session Slides and File Parts:** Available at the [Session 3](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%203) folder.
 
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%203/Diet%20Coke%20Can.png" width="500"> 
+
+**Figure:** _A 355 ml slim Diet Coke can_.
+</p>
+
+<p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%203/Bishop.png" width="500"> 
+
+**Figure:** _BONUS: A Bishop_.
+</p>
+
 ([ back to top ](#back_to_top))
 
 ---
