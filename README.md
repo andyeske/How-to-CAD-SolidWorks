@@ -129,7 +129,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 * A model of the [Taj Mahal](https://i.pinimg.com/736x/c0/76/38/c076387b24eb42495cefa9b230a61dd4.jpg).
 
 **Session Recordings:** 
-* Asynchronous: To be posted.
+* Asynchronous: https://youtu.be/X6WgHqn6B4k.
 * In-person: To be posted.
 
 **Session Slides and File Parts:** Available at the [Session 3](https://github.com/andyeske/How-to-CAD-SolidWorks/tree/main/Session%20Files/Session%203) folder.
