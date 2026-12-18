@@ -141,6 +141,12 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 </p>
 
 <p align="left">
+<img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%203/Taj%20Mahal.png" width="500"> 
+
+**Figure:** _A model of the Taj Mahal_.
+</p>
+
+<p align="left">
 <img src="https://github.com/andyeske/How-to-CAD-SolidWorks/blob/main/Session%20Files/Session%203/Bishop.png" width="500"> 
 
 **Figure:** _BONUS: A Bishop_.
