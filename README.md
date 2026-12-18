@@ -218,7 +218,7 @@ _This course acts as an updated edition to the original [“How to CAD Almost An
 
 ---
 <a name="S7"></a>
-### Session 7: Variable tables and equatinos.
+### Session 7: Variable tables and equations.
 (Wednesday, January 27)
 
 **Objective:** In this session, we’ll investigate two often underappreciated yet extremely useful tools, parameters and equations. These tools allow the user to create various configurations of the same model, which can vary in size, shape, and even color! Session 7’s goals include:
